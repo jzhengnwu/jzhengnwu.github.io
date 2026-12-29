@@ -13,6 +13,44 @@ AcadHomepage
 
 <p align="center">A Modern and Responsive Academic Personal Homepage</p>
 
+## Updating Jie Zheng’s homepage
+
+Open [`_pages/about.md`](./_pages/about.md) and click the pencil icon to edit the homepage. Keep the existing heading IDs so the navigation links still work. The examples below are templates. Replace the sample text and URLs before committing.
+
+### Publications
+
+Find `<div class="pub-list" markdown="1">` and add papers before its closing `</div>`. Use one paragraph per paper with a blank line between entries. For a new year, insert a bold year label above the previous year. For an existing year, add the paper below its label. Put the newest papers first.
+
+```markdown
+**Year 2026**
+
+A. Author, **J. Zheng**, and B. Author, “[Paper title](https://example.org/article),” ***Journal name***, 2026. [[Full Paper](https://example.org/paper.pdf)] [[Simulation Codes](https://example.org/code.zip)]
+```
+
+Link the title to the publisher’s page and bold **J. Zheng** in the author list. Omit any unavailable PDF or code link.
+
+### Honors and Awards
+
+Leave a blank line after the heading with `id="-honors-and-awards"`. Add one bullet per award before the Services heading, newest first.
+
+```markdown
+- **2026** — Award name, awarding organization
+```
+
+### Services
+
+Leave a blank line after the heading with `id="-services"`. Add one bullet per role.
+
+```markdown
+- **2025–present** — Role, committee or professional society
+```
+
+Edit the biographies and email above Publications in the same file. For the sidebar name and title, edit `author.name` and `author.bio` in [`_config.yml`](./_config.yml). To change the navigation, edit [`_data/navigation.yml`](./_data/navigation.yml) and match each link to its section ID.
+
+Click **Commit changes**. Once the edits reach `main` and GitHub Pages finishes deploying, check the [homepage](https://jzhengnwu.github.io/).
+
+## Original AcadHomepage template guide
+
 <p align="center">
     <br>
     <img src="docs/screenshot.png" width="100%"/>
