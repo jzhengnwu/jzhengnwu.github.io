@@ -14,6 +14,44 @@ AcadHomepage
 
 <p align="center">一个现代、响应式的个人学术主页</p>
 
+## 如何更新郑杰的个人主页
+
+在 GitHub 打开 [`_pages/about.md`](../_pages/about.md)，点击右上角的铅笔图标进行编辑。保留各栏目标题的 `id`，以便顶部导航准确跳转。以下示例供复制使用，提交前请替换示例文字和链接。
+
+### Publications（论文）
+
+找到 `<div class="pub-list" markdown="1">`，将论文写在这个标签与对应的 `</div>` 之间。每篇论文单独成段，段落之间留一空行。同一年份的论文直接加在已有年份下。新增年份时，在上一年上方添加加粗的年份标题，最新论文排在最前。
+
+```markdown
+**Year 2026**
+
+A. Author, **J. Zheng**, and B. Author, “[Paper title](https://example.org/article),” ***Journal name***, 2026. [[Full Paper](https://example.org/paper.pdf)] [[Simulation Codes](https://example.org/code.zip)]
+```
+
+按论文署名顺序填写作者，加粗 **J. Zheng**。标题链接到出版社的论文页，Full Paper 链接到 PDF，Simulation Codes 链接到仿真代码。缺少 PDF 或代码时，删去对应的整组链接。
+
+### Honors and Awards（荣誉与奖励）
+
+找到含 `id="-honors-and-awards"` 的标题，在标题下空一行，接着在 Services 标题之前逐行添加奖项，按年份从新到旧排列。
+
+```markdown
+- **2026** — 奖项名称，颁发单位
+```
+
+### Services（学术服务）
+
+找到含 `id="-services"` 的标题，在标题下空一行，每项学术服务写一行。
+
+```markdown
+- **2025–至今** — 职务，委员会或学术组织名称
+```
+
+中英文简介和邮箱也在该文件中，位于 Publications 上方。侧栏姓名和头衔分别在 [`_config.yml`](../_config.yml) 的 `author.name` 和 `author.bio` 中修改。调整顶部导航时，编辑 [`_data/navigation.yml`](../_data/navigation.yml)，确保链接与栏目标题的 `id` 对应。
+
+点击 **Commit changes** 提交。改动进入 `main` 分支且 GitHub Pages 部署完成后，打开[个人主页](https://jzhengnwu.github.io/)核对内容。
+
+## AcadHomepage 原模板使用说明
+
 
 <p align="center">
     <br>
